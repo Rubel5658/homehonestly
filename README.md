@@ -5,25 +5,25 @@ GitHub Pages project for an original homeowner's guide to planning home improvem
 ## Repository settings
 
 - GitHub username: `rubel5658`
-- Repository name: `home-improvement-guide`
-- Expected published URL: https://rubel5658.github.io/home-improvement-guide/
+- Repository name: `homehonestly`
+- Expected published URL: https://rubel5658.github.io/homehonestly/
 
 ## Publish
 
-1. Create a **public** repository named `home-improvement-guide` under the `rubel5658` account.
+1. Create a **public** repository named `homehonestly` under the `rubel5658` account.
 2. Upload `index.html`, `robots.txt`, `sitemap.xml`, and `README.md` directly into the repository root.
 3. Open **Settings → Pages**.
 4. Choose **Deploy from a branch**, select `main` and `/(root)`, then save.
 5. Wait for the Pages deployment to complete and test these URLs:
-   - https://rubel5658.github.io/home-improvement-guide/
-   - https://rubel5658.github.io/home-improvement-guide/robots.txt
-   - https://rubel5658.github.io/home-improvement-guide/sitemap.xml
+   - https://rubel5658.github.io/homehonestly/
+   - https://rubel5658.github.io/homehonestly/robots.txt
+   - https://rubel5658.github.io/homehonestly/sitemap.xml
 
 ## Google Search Console
 
-1. Add `https://rubel5658.github.io/home-improvement-guide/` as a URL-prefix property.
+1. Add `https://rubel5658.github.io/homehonestly/` as a URL-prefix property.
 2. Verify ownership using a method offered by Search Console. If Google gives you an HTML verification file, upload that exact file to the repository root and wait for deployment.
-3. Submit `https://rubel5658.github.io/home-improvement-guide/sitemap.xml`.
+3. Submit `https://rubel5658.github.io/homehonestly/sitemap.xml`.
 4. Inspect the homepage URL and request indexing if available.
 5. Check indexing status later. Sitemap submission does not guarantee indexing or ranking.
 
