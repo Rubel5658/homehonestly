@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rubel5658.github.io/home-improvement-guide/sitemap.xml
